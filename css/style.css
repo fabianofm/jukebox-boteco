@@ -1,0 +1,18 @@
+.jb-playlist {
+    max-width: 800px;
+    margin: 0 auto;
+}
+.jb-music {
+    border: 1px solid #ccc;
+    padding: 10px;
+    margin-bottom: 20px;
+    background: #fefefe;
+    border-radius: 10px;
+}
+button {
+    padding: 6px 12px;
+    background: #222;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+}
